@@ -1,0 +1,6 @@
+{
+  "name": "모둠짝 — 학생 무작위 그룹 배정기",
+  "description": "학생 이름을 엔터로 입력해 무작위로 팀을 배정하고, 인원수 설정 및 테마별 자동 그룹명과 파스텔 색상 이름카드로 구분해 보여주는 모둠 편성 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
